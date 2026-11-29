@@ -8584,7 +8584,7 @@ MonoBehaviour:
   EscolherReceitaSFX: {fileID: 8300000, guid: 8022f29917b846d46b0cc62147a4ba19, type: 3}
   AlreadyCooked: 0
   AbacaxiDecrease: 0
-  ArrozDecrease: 6
+  ArrozDecrease: 3
   CarneDecrease: 2
   FarinhaDecrease: 0
   FeijaoDecrease: 4
@@ -12135,7 +12135,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 5X
+  m_text: 4X
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c9b7de109fc90f841ba4be5d179f957a, type: 2}
   m_sharedMaterial: {fileID: -8265847846871963398, guid: c9b7de109fc90f841ba4be5d179f957a, type: 2}
@@ -20825,7 +20825,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 6X
+  m_text: 3X
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c9b7de109fc90f841ba4be5d179f957a, type: 2}
   m_sharedMaterial: {fileID: -8265847846871963398, guid: c9b7de109fc90f841ba4be5d179f957a, type: 2}
@@ -29543,7 +29543,7 @@ MonoBehaviour:
   EscolherReceitaSFX: {fileID: 8300000, guid: 8022f29917b846d46b0cc62147a4ba19, type: 3}
   AlreadyCooked: 0
   AbacaxiDecrease: 3
-  ArrozDecrease: 5
+  ArrozDecrease: 4
   CarneDecrease: 0
   FarinhaDecrease: 0
   FeijaoDecrease: 0

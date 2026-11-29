@@ -151,8 +151,9 @@ public class StoryBoard2 : MonoBehaviour
                 }
             }
 
+            dayCount.Resultado();
         }
-     
+
         if (acabouDeVez == true) //encerra o jogo pra sempre pra valer
         {
             dayCount.Resultado();

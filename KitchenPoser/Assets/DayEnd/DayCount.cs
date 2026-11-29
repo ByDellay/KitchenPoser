@@ -98,6 +98,7 @@ public class DayCount : MonoBehaviour
 
     public void Resultado()
     {
+        Debug.Log(receitasCountFinal);
         receitasCozinhadasFinal.text = $"receitas cozinhadas: {receitasCountFinal.ToString()}";
         if (receitasCountFinal <= 3)
         {
