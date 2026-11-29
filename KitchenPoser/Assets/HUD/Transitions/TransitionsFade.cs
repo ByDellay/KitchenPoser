@@ -26,6 +26,11 @@ public class TransitionsFade : MonoBehaviour
         StartCoroutine(LoadNewScene(Scene));
     }
 
+    public void CallCoroutine_LoadEndStory(string Scene)
+    {
+        StartCoroutine(LoadEndStory());
+    }
+
     public void CallCoroutine_LoadOtherGameSection()
     {
         StartCoroutine(LoadOtherGameSection());
@@ -71,6 +76,18 @@ public class TransitionsFade : MonoBehaviour
 
         CrossFade.SetBool("GoFadeIn", true);
         DayCount.Instance.encerrarCozinhar();
+        //GameManager.Instance.ChangeScene(); // Troca de cena    
+    }
+
+    public IEnumerator LoadEndStory()
+    {
+        CrossFade.SetTrigger("Start");
+        CrossFade.SetBool("GoFadeIn", false);
+
+        yield return new WaitForSeconds(FadeTime);
+
+        CrossFade.SetBool("GoFadeIn", true);
+        StoryBoard2.Instance.NextPanel();
         //GameManager.Instance.ChangeScene(); // Troca de cena    
     }
 

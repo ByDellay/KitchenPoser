@@ -3,6 +3,8 @@ using UnityEngine.UI;
 
 public class StoryBoard2 : MonoBehaviour
 {
+    public static StoryBoard2 Instance;
+
     [Header("outro")]
     public GameObject revelacao;
     public GameObject storyBoard;
@@ -37,13 +39,18 @@ public class StoryBoard2 : MonoBehaviour
 
     private void Start()
     {
+        if (Instance == null)
+        {
+            Instance = this;
+        }
+
         fim = false;
         bad = false;
         good = false;
         perfect = false;
         acabouDeVez = false;
         FinalStoryBoard(); //temp
-        NextButton.onClick.AddListener(NextPanel);
+        //NextButton.onClick.AddListener(NextPanel);
     }
 
     public void FinalStoryBoard()
