@@ -118,5 +118,11 @@ public class DayCount : MonoBehaviour
 
         }
     }
+
+    public void Fechar()
+    {
+        Debug.Log("fecho");
+        Application.Quit();
+    }
 }
 // TransitionsFade.Instance.CallCoroutine_LoadOtherGameSection(); <- trocar de cena (nao da pra chamar corrotina, só função publica)
