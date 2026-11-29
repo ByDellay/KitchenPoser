@@ -9,6 +9,8 @@ public class TransitionsFade : MonoBehaviour
     int FadeTime = 2;
     public Animator CrossFade;
     public bool canNextDay;
+    [SerializeField] private AudioClip ClickSFX;
+    public bool JaClicou = true;
 
     private void Awake()
     {
@@ -81,14 +83,21 @@ public class TransitionsFade : MonoBehaviour
 
     public IEnumerator LoadEndStory()
     {
-        CrossFade.SetTrigger("Start");
-        CrossFade.SetBool("GoFadeIn", false);
+        AudioManager.Instance.AudioPlaySFX(ClickSFX, transform, 1f, 1f);
+        if (JaClicou == true)
+        {
 
-        yield return new WaitForSeconds(FadeTime);
+            JaClicou = false;
 
-        CrossFade.SetBool("GoFadeIn", true);
-        StoryBoard2.Instance.NextPanel();
-        //GameManager.Instance.ChangeScene(); // Troca de cena    
+            CrossFade.SetTrigger("Start");
+            CrossFade.SetBool("GoFadeIn", false);
+
+            yield return new WaitForSeconds(FadeTime);
+
+            JaClicou = true;
+            CrossFade.SetBool("GoFadeIn", true);
+            StoryBoard2.Instance.NextPanel();
+        }    
     }
 
     public IEnumerator LoadNextDay()

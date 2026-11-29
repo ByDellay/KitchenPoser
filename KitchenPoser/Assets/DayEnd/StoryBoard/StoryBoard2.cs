@@ -11,6 +11,8 @@ public class StoryBoard2 : MonoBehaviour
     public GameObject finalFIM;
 
     public Button NextButton;
+    
+    
 
     [Header("fim do mundo")]
     public GameObject fimEnding;
@@ -157,6 +159,7 @@ public class StoryBoard2 : MonoBehaviour
             finalFIM.SetActive(true);
             storyBoard.SetActive(false);
         }
+        
         
     }
 

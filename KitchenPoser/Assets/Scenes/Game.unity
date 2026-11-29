@@ -9947,7 +9947,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &558490340
 Transform:
   m_ObjectHideFlags: 0
@@ -36298,7 +36298,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1869437267
 Transform:
   m_ObjectHideFlags: 0
@@ -37445,6 +37445,14 @@ PrefabInstance:
     - target: {fileID: 1045396617909604033, guid: 2ec36e6d524318d4e94a24f84f00ace5, type: 3}
       propertyPath: m_Name
       value: TransitionManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 3551459429853254374, guid: 2ec36e6d524318d4e94a24f84f00ace5, type: 3}
+      propertyPath: ClickSFX
+      value: 
+      objectReference: {fileID: 8300000, guid: 6bca4623a473dbf4bb0d29ae512156a2, type: 3}
+    - target: {fileID: 3551459429853254374, guid: 2ec36e6d524318d4e94a24f84f00ace5, type: 3}
+      propertyPath: JaClicou
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3551459429853254374, guid: 2ec36e6d524318d4e94a24f84f00ace5, type: 3}
       propertyPath: CrossFade
