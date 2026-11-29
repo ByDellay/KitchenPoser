@@ -144,15 +144,6 @@ public class GameManager : MonoBehaviour
             //TransitionsFade.Instance.CallCoroutine_LoadOtherGameSection();
             //Debug.Log(TotalFails);
         }
-
-        if (Input.GetKeyDown(KeyCode.Space)) //APAGAR ISSO AQUI QUANDO BUILDAR!!!
-        {
-            foreach (Alimentos.ItemType item in
-                 System.Enum.GetValues(typeof(Alimentos.ItemType)))
-            {
-                AddItem(item);
-            }
-        }
     }
 
     public void NoBreak()
