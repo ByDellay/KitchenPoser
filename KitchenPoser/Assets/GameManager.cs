@@ -114,7 +114,7 @@ public class GameManager : MonoBehaviour
         Fogao.onClick.AddListener(CallCookRecipe);
 
         DC = gameManager.GetComponent<DayCount>();
-        unBreakTime = 5;
+        unBreakTime = 4;
     }
 
     public void Update()
